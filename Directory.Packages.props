@@ -15,14 +15,14 @@
       Güncel 8.x yamasını görmek için "dotnet list package" komutunu outdated
       seçeneğiyle çalıştırın (XML yorumunda çift tire kullanılamaz).
     -->
-    <PackageVersion Include="MassTransit" Version="8.5.11" />
+    <PackageVersion Include="MassTransit" Version="8.5.12" />
     <PackageVersion Include="MassTransit.RabbitMQ" Version="8.5.11" />
     <PackageVersion Include="MassTransit.EntityFrameworkCore" Version="8.5.11" />
   </ItemGroup>
 
   <ItemGroup Label="Scheduling">
     <!-- Saga timeout'ları: MassTransit.Quartz (in-process) + Postgres job store (order_db, "quartz" şeması). -->
-    <PackageVersion Include="MassTransit.Quartz" Version="8.5.11" />
+    <PackageVersion Include="MassTransit.Quartz" Version="8.5.12" />
     <PackageVersion Include="Quartz" Version="3.22.6" />
     <PackageVersion Include="Quartz.Extensions.Hosting" Version="3.22.6" />
     <PackageVersion Include="Quartz.Serialization.SystemTextJson" Version="3.22.6" />
